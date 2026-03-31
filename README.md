@@ -1,5 +1,8 @@
 # Ruby Bagel Shop (Rails + Stimulus)
 
+![Demo](demo.gif)
+
+
 [![CI](https://github.com/stussysenik/ruby-playground-a-bagel-shop/actions/workflows/ci.yml/badge.svg)](https://github.com/stussysenik/ruby-playground-a-bagel-shop/actions/workflows/ci.yml)
 [![Ruby](https://img.shields.io/badge/Ruby-4.0.1-CC342D?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
 [![Rails](https://img.shields.io/badge/Rails-8.1.2-D30001?logo=rubyonrails&logoColor=white)](https://rubyonrails.org/)
